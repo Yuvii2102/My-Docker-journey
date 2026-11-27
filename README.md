@@ -1,4 +1,4 @@
-# My Docker Zero to Hero Documentation – Hands - on Practicals I Learned and Practiced
+# My Docker Zero to Hero Documentation – Hands on Practicals I Learned and Practiced
 
 This repository contains my hands-on Docker learning journey. I have practised Docker commands, created containers and custom images, worked with volumes, networking, Docker Hub and Docker Compose.
 
